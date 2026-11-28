@@ -1,0 +1,74 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.img{
+    display: block;
+    width: 100%;
+}
+
+:root{
+    /* Colores */
+    --color-coralOscuro: #e11d48;
+    --color-coralSuave: #fff1f3;
+    --color-azul: #3b5bfd;
+    --color-azulOscuro: #2541d8;
+    --color-textoPrincipal: #0f172a;
+    --color-textoSecundario: #475569;
+}
+
+.header{
+    background: linear-gradient(to left, 
+    var(--color-azul), 
+    var(--color-coralOscuro)
+    );
+
+    width: 100%;
+}
+
+.header__top{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+.header__nav{
+    display: flex;
+    gap: 40px;
+}
+
+.header__content{
+    display: flex;
+    flex: 1 1 auto;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.header__picture{
+    
+}
+
+.header__img{
+    max-width: 24rem;
+}
+
+.header__link{
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: PlusJakartaSans-Regular;
+    src: url(../fonts/PlusJakartaSans-Regular.ttf);
+}
+@font-face {
+    font-family: PlusJakartaSans-Bold;
+    src: url(../fonts/PlusJakartaSans-Bold.ttf);
+}
+@font-face {
+    font-family: PlusJakartaSans-ExtraBold;
+    src: url(../fonts/PlusJakartaSans-ExtraBold.ttf);
+}
