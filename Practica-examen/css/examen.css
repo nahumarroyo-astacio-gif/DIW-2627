@@ -1,13 +1,37 @@
+/* Reset */
+
+
 *{
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-.img{
+img{
     display: block;
     width: 100%;
 }
+
+/* Fuentes */
+
+@font-face {
+    font-family: "Plus Jakarta Sans";
+    src: url(../fonts/PlusJakartaSans-Regular.ttf);
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Plus Jakarta Sans";
+    src: url(../fonts/PlusJakartaSans-Bold.ttf);
+    font-weight: 700;
+}
+@font-face {
+    font-family: "Plus Jakarta Sans";
+    src: url(../fonts/PlusJakartaSans-ExtraBold.ttf);
+    font-weight: 800;
+}
+
+
+/* Variables */
 
 :root{
     /* Colores */
@@ -17,7 +41,46 @@
     --color-azulOscuro: #2541d8;
     --color-textoPrincipal: #0f172a;
     --color-textoSecundario: #475569;
+
+    --fuente-principal: "Plus Jakarta Sans", sans-serif;
+
+    --ancho-container:1200px
 }
+
+/* Estilos generales */
+
+body{
+    font-family: var(--fuente-principal);
+    color: var(--color-textoPrincipal);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+h1{
+    font-size: 3.5rem;
+    font-weight: 800;
+}
+
+h2{
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+h3{
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+p{
+    font-size: 1rem;
+    color: var(--color-textoSecundario);
+}
+
+a{
+    text-decoration: none;
+}
+
+/* HEADER */
 
 .header{
     background: linear-gradient(to left, 
@@ -26,6 +89,7 @@
     );
 
     width: 100%;
+    color: white;
 }
 
 .header__top{
@@ -41,34 +105,451 @@
     gap: 40px;
 }
 
+.header__logo{
+    font-size: 1.5rem;
+}
+
+.header__link{
+    color: white;
+    font-weight: 700;
+}
+
 .header__content{
     display: flex;
-    flex: 1 1 auto;
+    justify-content: space-between;
+    align-items: center;
     width: 100%;
-    max-width: 1200px;
+    max-width: var(--ancho-container);
+    margin: 0 auto;
+    padding: 40px;
+    gap: 40px;
+}
+
+.header__text{
+    flex: 1;
+}
+
+.header__tag{
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.header__title{
+    margin-bottom: 20px;
+}
+
+.header__description{
+    color: white;
+    margin-bottom: 25px;
+}
+
+.header__btn{
+    display: inline-block;
+    background-color: white;
+    color: var(--color-azul);
+    padding: 20px;
+    border-radius: 30px;
+    font-weight: 700;
 }
 
 .header__picture{
-    
+    flex: 1;
 }
 
 .header__img{
     max-width: 24rem;
+    margin: 0 auto;
 }
 
-.header__link{
-    text-decoration: none;
+/* Conocenos */
+
+.conocenos{
+    padding: 50px;
 }
 
-@font-face {
-    font-family: PlusJakartaSans-Regular;
-    src: url(../fonts/PlusJakartaSans-Regular.ttf);
+.conocenos__bloque{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    max-width: var(--ancho-container);
+    margin: 0 auto;
 }
-@font-face {
-    font-family: PlusJakartaSans-Bold;
-    src: url(../fonts/PlusJakartaSans-Bold.ttf);
+
+.conocenos__text{
+    flex: 1;
 }
-@font-face {
-    font-family: PlusJakartaSans-ExtraBold;
-    src: url(../fonts/PlusJakartaSans-ExtraBold.ttf);
+
+.conocenos__pregunta{
+    margin-bottom: 20px;
+}
+
+.conocenos__parrafo{
+    margin-bottom: 25px;
+}
+
+.conocenos__btn{
+    display: inline-block;
+    background-color: var(--color-azul);
+    color: white;
+    padding: 20px;
+    border-radius: 30px;
+    font-weight: 700;
+}
+
+.conocenos__people{
+    flex: 1;
+}
+
+.conocenos__img{
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+/* Formacion */
+
+.formacion{
+    background-color: var(--color-coralSuave);
+    padding: 50px;
+    text-align: center;
+    justify-content: center;
+}
+
+.formacion__bloque{
+    max-width: var(--ancho-container);
+    margin: 0 auto;
+}
+
+.formacion__plan{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.formacion__cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.formacion__card{
+    flex: 1;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgb(0, 0, 0, 0.08);
+}
+
+.formacion__picture{
+    width: 100%;
+}
+
+.formacion__img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.formacion__card-title{
+    padding: 25px;
+}
+
+.formacion__card-description{
+    padding: 10px;
+}
+
+.formacion__card-btn{
+    display: inline-block;
+    margin: 20px;
+    background-color: var(--color-azul);
+    color: white;
+    padding: 15px;
+    border-radius: 25px;
+    font-weight: 700;
+}
+
+/* SUEÑO */
+
+.sueno{
+    background-color: var(--color-coralOscuro);
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.sueno__frase{
+    max-width: var(--ancho-container);
+    margin: 0 auto;
+}
+
+.sueno__texto{
+    font-size: 2rem;
+    font-weight: 800;
+    color: white;
+}
+
+/* TRABAJO */
+
+.trabajo{
+    padding: 50px;
+}
+
+.trabajo__titulo{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.trabajo__galeria{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: var(--ancho-container);
+    margin: 0 auto;
+}
+
+.trabajo__img{
+    width: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* EXPERTOS */
+
+.expertos{
+    background-color: var(--color-coralSuave);
+    padding: 50px;
+    text-align: center;
+}
+
+.expertos__titulo{
+    margin-bottom: 40px;
+}
+
+.expertos__galeria{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    max-width: var(--ancho-container);
+    margin: 0 auto;
+}
+
+.expertos__img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+/* EXPERTOS */
+
+.contactanos{
+    padding: 50px;
+}
+
+.contactanos__bloque{
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.contactanos__titulo{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contactanos__formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contactanos__campo{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contactanos__label{
+    font-weight: 700px;
+}
+
+.contactanos__input,
+.contactanos__textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.contactanos__acciones{
+    text-align: center;
+}
+
+.contactanos__btn{
+    background-color: var(--color-azul);
+    color: white;
+    padding: 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* FOOTER */
+.footer{
+    background-color: var(--color-coralOscuro);
+    color: white;
+    padding: 35px;
+}
+
+.footer__contenido{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    max-width: var(--ancho-container);
+    margin: 0 auto;
+}
+
+.footer__redes{
+    flex: 1;
+}
+
+.footer__titulo{
+    margin-bottom: 15px;
+}
+
+.footer__iconos{
+    display: flex;
+    gap: 20px;
+}
+
+.footer__link{
+    color: white;
+    font-size: 1.3rem;
+}
+
+.footer__nav{
+    display: flex;
+    gap: 25px;
+}
+
+.footer__nav-link{
+    color: white;
+}
+
+.footer__copyright{
+    color: white;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.footer__imagen{
+    flex: 1;
+}
+
+.footer__img{
+    max-width: 12rem;
+    margin: 0 auto;
+}
+
+   /* 13. RESPONSIVE - TABLET */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 2.25rem;
+    }
+
+    h2 {
+        font-size: 1.75rem;
+    }
+
+    /* Header */
+
+    .header__top {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .header__nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .header__content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Conócenos */
+
+    .conocenos__bloque {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    /* Formación */
+
+    .formacion__cards {
+        flex-direction: column;
+    }
+
+    .formacion__card {
+        width: 100%;
+    }
+
+    /* Trabajo */
+
+    .trabajo__img {
+        width: calc(50% - 10px);
+    }
+
+    /* Expertos */
+
+    .expertos__galeria {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .expertos__img {
+        width: 75px;
+        height: 75px;
+    }
+
+    /* Footer */
+
+    .footer__contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer__iconos,
+    .footer__nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+/* 14. RESPONSIVE - MÓVIL */
+
+@media (max-width: 480px) {
+
+    .header__content {
+        padding: 30px 20px;
+    }
+
+    .header__nav {
+        gap: 10px;
+    }
+
+    .trabajo__img {
+        width: 100%;
+    }
+
+    .sueño__texto {
+        font-size: 1.5rem;
+    }
 }
