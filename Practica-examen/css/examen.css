@@ -5,6 +5,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    border: 3px solid red;
 }
 
 img{
@@ -509,7 +510,7 @@ a{
     /* Trabajo */
 
     .trabajo__img {
-        width: calc(50% - 10px);
+        width: 590px;
     }
 
     /* Expertos */
@@ -543,7 +544,7 @@ a{
 @media (max-width: 480px) {
 
     .header__content {
-        padding: 30px 20px;
+        padding: 25px;
     }
 
     .header__nav {
@@ -558,3 +559,14 @@ a{
         font-size: 1.5rem;
     }
 }
+
+
+/* flex: 0 (flex-grow: no crece si sobra espacio)
+    1 (flex-shrink: puede reducir si falta espacio)
+    auto (flex-basis: Su tamaño inicial depende de su contenido o tamaño definido)*/
+
+/* Flex-wrap: permite que los elementos salten de linea cuando no cabe todo en una misma linea
+tiene tres valore:
+- nowrap: los valores intentan mantenerse en una misma linea
+-wrap: Si no caben, salta a la siguiente linea
+-wrap-reverse:  permite saltar de linea pero invierte el orden de las filas en el eje transversal*/
