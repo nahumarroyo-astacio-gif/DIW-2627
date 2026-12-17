@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 95%;
+    height: 100vh;
+    max-width: 900px;
+    margin: 0 auto; /* Centra el contenedor en la pantalla */
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(6, 1fr);
+    grid-template-areas: 
+        "header"
+        "navegacion"
+        "sidebar_1"
+        "main"
+        "sidebar_2"
+        "footer";
+    color: white;
+}
+
+/* Añadimos padding para separar el texto de los bordes como en la imagen */
+.container > div {
+    padding: 20px;
+}
+
+.header {
+    background-color: #5b8ce2;
+    grid-area: header;
+}
+
+.navegacion {
+    background-color: #f47b47;
+    grid-area: navegacion;
+}
+
+.sidebar_1 {
+    background-color: #5b9694;
+    grid-area: sidebar_1;
+}
+
+.main {
+    background-color: #d61c38;
+    grid-area: main;
+}
+
+.sidebar_2 {
+    background-color: #000080;
+    grid-area: sidebar_2;
+}
+
+.footer {
+    background-color: #800080;
+    grid-area: footer;
+}
+
+/* Pantallas a partir de 768px */
+@media screen and (min-width: 768px) {
+    body {
+        /* Degradado de fondo que aparece a los lados en pantallas grandes */
+        background: linear-gradient(90deg, #98f5ca 0%, #1ea1f2 100%);
+    }
+
+    .container {
+        background-color: white; /* Fondo blanco para que se vean los huecos (gap) */
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: 80px 80px auto auto 80px;
+        gap: 15px;
+        grid-template-areas: 
+            "header    header     header     header"
+            "sidebar_1 navegacion navegacion navegacion"
+            "sidebar_1 main       main       sidebar_2"
+            "sidebar_1 main       main       sidebar_2"
+            "footer    footer     footer     sidebar_2";
+    }                        
+}
