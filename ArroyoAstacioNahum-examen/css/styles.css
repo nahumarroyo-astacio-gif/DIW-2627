@@ -1,0 +1,379 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+img{
+    display: block;
+    width: 100%;
+}
+
+/* Fuentes */
+
+@font-face {
+    font-family: "Plus Jakarta Sans";
+    src: url(../fonts/PlusJakartaSans-VariableFont_wght.ttf);
+}
+
+/* Variables */
+
+:root{
+
+    /* COLORES */
+    --color-rosa: #b8336a;
+    --color-turquesa: #068d9d;
+    --color-naranja: #ff8015;
+    --color-gris: #484349;
+    --color-grisClaro: #f2f2f2;
+    --color-negro: #000000;
+    --color-blanco: #ffffff;
+
+    --fuente-ptincipal: "Plus Jakarta Sans", sans-serif;
+
+    --ancho-container: 1200px;
+}
+
+body{
+    --fuente-principal:var(--fuente-principal);
+    color: var(--color-blanco);
+
+}
+
+h1{
+    font-size: 2.6rem;
+    font-weight: 800;
+}
+
+h2{
+    font-size: 1.75rem;
+    font-weight: 800;
+}
+
+h3{
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+p{
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* HEADER */
+
+.header{
+    width: 100%;
+    color: var(--color-blanco);
+}
+
+.header__top{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+.header__nav{
+    display: flex;
+    gap: 40px;
+}
+
+.header__logo{
+    font-size: 20rem;
+}
+
+.header__link:first-child{
+    color: var(--color-rosa);
+}
+
+.header__link{
+    color: var(--color-gris);
+    text-decoration: none;
+}
+
+/* ================================
+            SECTION 
+    ================================= */
+
+
+/* GRUPO */
+
+.grupo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.grupo__btn{
+    width: 20%;
+    padding: 10px;
+    border-radius: 25px;
+    background-color: var(--color-naranja);
+    color: var(--color-blanco);
+}
+
+
+
+/* EVENTOS */
+
+.eventos{
+    padding: 50px;
+    text-align: center;
+    justify-content: center;
+}
+
+.eventos__bloque{
+    max-width: var(--ancho-container);
+    margin: 0 auto;
+}
+
+.eventos__proximo{
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--color-negro);
+}
+
+.eventos__cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.eventos__card{
+    flex: 1;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgb(0, 0, 0, 0.08);
+}
+
+.eventos__picture{
+    width: 100%;
+}
+
+.eventos__img{
+    width: 100%;
+    height: 12.5rem;
+    object-fit: cover;
+}
+
+.eventos__titulo{
+    padding: 25px;
+    color: var(--color-turquesa);
+}
+
+.eventos__text{
+padding: 10px;
+color: var(--color-negro);
+}
+
+.eventos__perfil{
+    width: 2.85rem;
+    height: 2.85rem;
+    border-radius: 30px;
+}
+
+.eventos__organizacion{
+    color: var(--color-negro);
+}
+
+.eventos__organizado{
+    color: var(--color-gris);
+}
+
+
+/* CATEGORÍAS */
+
+.categorias{
+    padding: 50px;
+    background-color: var(--color-grisClaro);
+}
+
+.categorias__titulo{
+    text-align: center;
+    margin-bottom: 40px;
+    color: var(--color-negro);
+}
+
+.categorias__galeria{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: var(--ancho-container);
+    margin: 0 auto;
+    text-decoration: none;
+}
+
+.categorias__img{
+    width: 100%;
+    height: 11.5rem;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.categorias__text{
+    text-decoration: none;
+}
+
+/* COLORES */
+
+.colores{
+    display: flex;
+    width: 100%;
+}
+
+.colores__rosa{
+    justify-content: center;
+    padding: 40px;
+    width: 50%;
+    background-color: var(--color-rosa);
+    color: var(--color-blanco);
+}
+
+.colores__azul{
+    justify-content: center;
+    padding: 40px;
+    width: 50%;
+    background-color: var(--color-turquesa);
+    color: var(--color-blanco);
+}
+
+/* CUENTA */
+
+.cuenta{
+    padding: 50px;
+    background-color: var(--color-grisClaro);
+}
+
+.cuenta__bloque{
+    max-width: var(--ancho-container);
+    margin: 0 auto;
+    color: var(--color-blanco);
+}
+
+.cuenta__title{
+    text-align: center;
+    margin-bottom: 10px;
+    color: var(--color-negro);
+}
+
+.cuenta__subtitle{
+    text-align: center;
+    margin-bottom: 15px;
+    color: var(--color-gris);
+}
+
+.cuenta__formulario{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cuenta__campo{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contactanos__label{
+    font-weight: 700;
+    color: var(--color-negro);
+}
+
+.contactanos__input{
+    width: 45%;
+    padding: 12px;
+    border: 1px solid var(--color-gris);
+    border-radius: 8px;
+}
+
+.contactanos__btn{
+    width: 20%;
+    padding: 10px;
+    border-radius: 25px;
+    background-color: var(--color-naranja);
+    color: var(--color-blanco);
+}
+
+
+
+
+/* FOOTER */
+
+.footer{
+    padding: 35px;
+}
+
+.footer__bloque{
+    display: flex;
+    gap: 40px;
+    max-width: var(--ancho-container);
+    margin: 0 auto;
+}
+
+.footer__bloque{
+    color: var(--color-negro);
+}
+
+.footer__link:first-child{
+    color: var(--color-rosa);
+}
+
+.footer__link{
+    text-decoration: none;
+    color: var(--color-negro);
+}
+
+.footer{
+    justify-content: center;
+}
+
+
+@media(max-width: 992px){
+   h1{
+    font-size: 2.25rem;
+   }
+
+   h2{
+    font-size: 1.75rem;
+   }
+
+   h3{
+    font-size: 1.2rem;
+   }
+
+
+
+}
+
+
+@media (width: 768px){
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    h2{
+        font-size: 1.5rem;
+    }
+
+    h3{
+        font-size: 1rem;
+    }
+
+    .header__nav{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+
+    .eventos__cards{
+        width: 100%;
+        flex-wrap: wrap;
+    }
+}
