@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" fill="none">
+  <!-- House roof / architectural lines -->
+  <path d="M12 48L32 16L52 48" stroke="#0f172a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 48V34H46V48" stroke="#d97706" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Stylized vulture wing & beak silhouette -->
+  <path d="M22 30C27 25 35 23 41 25L45 27L40 29C37 31 32 32 28 32" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="34" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="24" fill="#0f172a">Vulture<tspan fill="#d97706">Home</tspan></text>
+  <text x="65" y="49" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="600" font-size="9" letter-spacing="1.8" fill="#64748b">ESPECULACIÓN RESIDENCIAL</text>
+</svg>

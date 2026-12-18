@@ -1,0 +1,141 @@
+================================================================
+TEXTOS DEL LAYOUT — VultureHome (Examen DIW 2º DAW)
+================================================================
+
+Título página: VultureHome — [Tu nombre]
+
+----------------------------------------------------------------
+BLOQUE 1: CABECERA HERO
+----------------------------------------------------------------
+Logo:
+VultureHome
+ESPECULACIÓN RESIDENCIAL
+
+Navegación principal:
+- Nosotros
+- Anuncios
+- Blog
+- Contacto
+
+Etiqueta superior:
+ARQUITECTURA RESIDENCIAL EXCLUSIVA
+
+Titular principal (H1):
+Venta de Casas y Apartamentos a precios abusivos
+
+
+----------------------------------------------------------------
+BLOQUE 2: MÁS SOBRE NOSOTROS
+----------------------------------------------------------------
+Título de sección (H2):
+Más Sobre Nosotros
+
+Tarjeta 01:
+Número: 01
+Título: SEGURIDAD JURÍDICA PARA EL FONDO
+Descripción: Blindamos cada contrato con cláusulas abusivas, tres meses de fianza, dos de garantía adicional y comisiones ocultas para proteger al inversor.
+Etiqueta (pill): Aval de tus padres incluido
+
+Tarjeta 02:
+Número: 02
+Título: EL MEJOR PRECIO (PARA NOSOTROS)
+Descripción: Inflamos el metro cuadrado un 340% sobre tu salario medio para convertir un bajo interior sin luz natural en una pieza de coleccionista.
+Etiqueta (pill): 95% de tu nómina mensual
+
+Tarjeta 03:
+Número: 03
+Título: A TIEMPO DE EMBARGARTE
+Descripción: Te encadenamos a una hipoteca variable a 40 años antes de que puedas terminar de leer la letra pequeña en la notaría. Rapidez total para cobrar.
+Etiqueta (pill): Deuda vitalicia garantizada
+
+Tarjeta 04:
+Número: 04
+Título: ASESORAMIENTO INTEGRAL DE HUMO
+Descripción: Una capa de pintura blanca sobre las humedades y llamamos "loft minimalista" a cocinar con los pies dentro de la ducha.
+Etiqueta (pill): 16 m² útiles sin ascensor
+
+Mosaico Interior:
+Insignia superior (badge): +15 AÑOS INFLANDO PRECIOS
+Texto flotante inferior:
+Garantía VultureHome:
+Hipoteca variable a 40 años con aval de tus padres.
+
+
+----------------------------------------------------------------
+BLOQUE 3: CASAS Y CHALETS EN VENTA
+----------------------------------------------------------------
+Título de sección (H2):
+Casas y Chalets en Venta
+
+Propiedad 1:
+Título: En la playa
+Descripción: Si sacas medio cuerpo por el tragaluz del baño con prismáticos divisas un trozo de mar entre dos grúas de obra.
+Precio: 1.850.000 €
+Características: WC: 1 | Garaje: 0 | Dormitorios: 1
+Botón: Ver Propiedad
+
+Propiedad 2:
+Título: Diseño moderno
+Descripción: Antiguo local comercial sin cédula de habitabilidad ni ventanas exteriores, pero con una derrama aprobada de 40.000 € por vecino para cambiar la fachada.
+Precio: 2.500.000 €
+Características: WC: 1 | Garaje: 0 | Dormitorios: 2
+Botón: Ver Propiedad
+
+Propiedad 3:
+Título: Casa con piscina
+Descripción: Exclusiva vivienda unifamiliar donde escuchas respirar al vecino a través del pladur y en la piscina solo cabe una colchoneta hinchable infantil.
+Precio: 3.400.000 €
+Características: WC: 2 | Garaje: 1 | Dormitorios: 3
+Botón: Ver Propiedad
+
+Botón general de sección:
+Ver Todas
+
+
+----------------------------------------------------------------
+BLOQUE 4: BANNER BOTÓN CTA
+----------------------------------------------------------------
+Título (H2):
+Encuentra la casa de tus sueños
+
+Descripción:
+Con el salario mínimo interprofesional solo necesitarás ahorrar íntegramente durante 138 años para pagar la entrada y los impuestos.
+
+Botón:
+Contáctanos
+
+
+----------------------------------------------------------------
+BLOQUE 5.1: EDITORIAL BLOG Y TESTIMONIOS
+----------------------------------------------------------------
+Título Blog (H2):
+Crónicas de la Especulación
+
+Entrada 1:
+Título: Decora tu terraza
+Metadatos: Escrito el: 12/05/2026 por: VultureHome S.L.
+Texto: Aprende a encajar una maceta y un taburete plegable en ese balcón de 1,5 m² por el que te cobramos un suplemento de 95.000 €.
+
+Entrada 2:
+Título: Guía para la decoración del salón
+Metadatos: Escrito el: 18/05/2026 por: Rentista Pro
+Texto: Descubre las ventajas de dormir en el sofá-cama sin dormitorio independiente: fríe un huevo sin salir del edredón y ahorra calefacción con el calor de la nevera.
+
+Título Testimonios (H2):
+Testimonios Reales
+
+Cita:
+Trato inolvidable de todo el personal de VultureHome: vendí mi riñón izquierdo y avalé con la pensión de mi abuela para comprar un cuarto sin ascensor con humedades. ¡Se han cumplido todas nuestras pesadillas financieras!
+Autor: — Víctor García Verdura (Hipotecado hasta 2066)
+
+----------------------------------------------------------------
+BLOQUE 6: PIE DE PÁGINA (FOOTER)
+----------------------------------------------------------------
+Copyright:
+Todos los Derechos Reservados · VultureHome 2026 (Artículo 47 de la Constitución: Solo en papel)
+
+Redes sociales (aria-label):
+- Facebook
+- X Twitter
+- Instagram
+- LinkedIn
